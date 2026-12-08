@@ -1,3 +1,4 @@
+
 # Miscellaneous
 *.class
 *.log
@@ -7,7 +8,7 @@
 .atom/
 .build/
 .buildlog/
-.history
+.history/
 .svn/
 .swiftpm/
 migrate_working_dir/
@@ -18,28 +19,59 @@ migrate_working_dir/
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+# VS Code
+# เปิดบรรทัดนี้ถ้าไม่ต้องการอัปโหลดการตั้งค่า VS Code
+# .vscode/
 
-# Flutter/Dart/Pub related
+# Flutter / Dart
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
+.packages
 /build/
 /coverage/
 
-# Symbolication related
+# Flutter generated files
+*.freezed.dart
+*.g.dart
+
+# Symbolication
 app.*.symbols
 
-# Obfuscation related
+# Obfuscation
 app.*.map.json
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Android build files
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/.gradle/
+/android/local.properties
+
+# iOS
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/ephemeral/
+
+# Temporary and backup
+*.tmp
+*.bak
+*.old
+
+# IDE and OS
+Thumbs.db
+Desktop.ini
+
+
+# Python virtual environments
+**/venv/
+**/.venv/
+**/__pycache__/
+
+# Large archives
+*.rar
+
