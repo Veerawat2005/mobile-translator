@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+protobuf==3.20
+mediapipe
+tensorflow
+pillow
+numpy
+temp
+datetime
+python-time
