@@ -7,6 +7,16 @@
 
 *English summary: a Flutter + MediaPipe + TFLite prototype that translates Thai sign language (29 isolated words) from the camera to text. Android only (arm64 device required). UI and model inference work; the real-time camera pipeline is still being debugged.*
 
+📱 Application Screenshot
+
+หน้าหลัก (Home Screen)
+
+
+
+🎬 Demo Video
+
+[▶️ คลิกเพื่อรับชมวิดีโอสาธิตการใช้งาน (Demo Video)](ใส่ลิงก์วิดีโอ GitHub ที่นี่)
+
 ## ฟีเจอร์
 
 - UI 5 หน้า: Splash, Home, Translate, History, Settings
